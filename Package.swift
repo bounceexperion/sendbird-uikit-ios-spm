@@ -24,11 +24,11 @@ let package = Package(
         ),
     ],
     targets: [
-        .binaryTarget(
-            name: "SendbirdUIKit",
-            url: "https://github.com/sendbird/sendbird-uikit-ios/releases/download/3.32.2/SendbirdUIKit.xcframework.zip", // SendbirdUIKit_URL
-            checksum: "0b3219d3b09b0a2be734dccb9f005b571e479ba68327df0178c20f5d5f75d1fe" // SendbirdUIKit_CHECKSUM
-        ),
+        // .binaryTarget(
+        //     name: "SendbirdUIKit",
+        //     url: "https://github.com/sendbird/sendbird-uikit-ios/releases/download/3.32.2/SendbirdUIKit.xcframework.zip", // SendbirdUIKit_URL
+        //     checksum: "0b3219d3b09b0a2be734dccb9f005b571e479ba68327df0178c20f5d5f75d1fe" // SendbirdUIKit_CHECKSUM
+        // ),
         .binaryTarget(
             name: "SendbirdUIMessageTemplate",
             url: "https://github.com/sendbird/sendbird-uikit-ios/releases/download/3.32.2/SendbirdUIMessageTemplate.xcframework.zip", // SendbirdUIMessageTemplate_URL
@@ -37,11 +37,11 @@ let package = Package(
         .target(
             name: "SendbirdUIKitTarget",
             dependencies: [
-                .target(name: "SendbirdUIKit"),
+                // .target(name: "SendbirdUIKit"),
                 .target(name: "SendbirdUIMessageTemplate"),
                 .product(name: "SendbirdChatSDK", package: "SendbirdChatSDK")
             ],
-            path: "Framework/Dependency",
+            path: "Sources",
             exclude: ["../../Sources"]
         ),
         .target(
